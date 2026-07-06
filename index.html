@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskMaster | Smart To-Do List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="container"><div class="logo"><i class="fa-solid fa-list-check"></i><h1>TaskMaster</h1></div><p class="subtitle">Smart To-Do List App</p></div></header>
+<main class="container">
+<section class="task-input"><div class="input-group"><input type="text" id="taskInput" placeholder="Enter a new task..."><button id="addTaskBtn"><i class="fa-solid fa-plus"></i> Add Task</button></div></section>
+<section class="statistics"><div class="stat-card"><h3>Total</h3><p id="totalTasks">0</p></div><div class="stat-card"><h3>Completed</h3><p id="completedTasks">0</p></div><div class="stat-card"><h3>Remaining</h3><p id="remainingTasks">0</p></div></section>
+<section class="controls"><input type="text" id="searchInput" placeholder="Search tasks..."><div class="filters"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="completed">Completed</button><button class="filter-btn" data-filter="pending">Pending</button></div></section>
+<section class="todo-list"><ul id="taskList"></ul></section>
+<section class="tips"><h2>Productivity Tips</h2><div class="tips-grid"><div class="tip-card"><i class="fa-solid fa-bullseye"></i><h3>Set Priorities</h3><p>Focus on important tasks first.</p></div><div class="tip-card"><i class="fa-solid fa-clock"></i><h3>Manage Time</h3><p>Break work into smaller tasks.</p></div><div class="tip-card"><i class="fa-solid fa-check-double"></i><h3>Stay Consistent</h3><p>Complete tasks every day.</p></div></div></section>
+</main>
+<footer><div class="container"><p>© 2026 TaskMaster | Developed for Codveda Technologies Web Development Internship</p></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
